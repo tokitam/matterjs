@@ -3,10 +3,7 @@
 WebGL + matter.js を使ったインタラクティブ物理デモ。  
 ネオンカラーの発光ブロックで作られたタワーをクリックで崩す。
 
-![demo image placeholder](docs/screenshot.png)
-
 <img width="449" height="432" alt="スクリーンショット 2026-07-07 19 00 33" src="https://github.com/user-attachments/assets/7498a429-bfb2-4d56-9cef-327f248b4cd1" />
-
 
 ## デモ
 
